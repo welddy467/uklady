@@ -1,0 +1,62 @@
+header{
+    background-color: #181717;
+    color: #8d8c8c;
+    text-align: center;
+    border-radius: 20px;
+    padding: 60px;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #8d8c8c;
+}
+
+section {
+  border: 2px solid #ccc;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.form input,
+.form button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.gallery img {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.layout1 .gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.layout2 .gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  gap: 10px;
+}
+
+.layout3 .gallery img {
+  display: inline-block;
+  margin: 5px;
+}
